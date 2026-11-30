@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212224040168
+# Name: KUSHMA S
+# Date: 30-11-2026
 
 
 # AIM:
@@ -41,6 +41,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="984" height="861" alt="image" src="https://github.com/user-attachments/assets/cb85ff02-2bf8-4ff6-9ca3-db3b2bf4ea85" />
 
 
 
@@ -60,6 +61,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1166" height="841" alt="image" src="https://github.com/user-attachments/assets/db8f8515-501a-4b1b-9f62-01d5fb6def46" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -68,6 +70,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="949" height="627" alt="image" src="https://github.com/user-attachments/assets/6e078f7f-40d2-432a-8325-7c6a44d41eaf" />
 
 
 
@@ -81,6 +84,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="899" height="726" alt="image" src="https://github.com/user-attachments/assets/283bb8e4-d06d-4b9e-b468-ecb410e5fb5f" />
 
 
 
@@ -99,6 +103,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="925" height="986" alt="image" src="https://github.com/user-attachments/assets/ee8ff8cc-07dd-4de0-a889-2e3411a73ba6" />
 
 
 
@@ -121,6 +126,7 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 
 
+<img width="887" height="754" alt="image" src="https://github.com/user-attachments/assets/10258695-910f-4153-86f1-5ff0fb3ce149" />
 
 
 
